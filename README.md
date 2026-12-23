@@ -1,5 +1,18 @@
 <h1 align="center">  Home Assignment - Example Voting App with Terraform to AWS</h1>
 
+## Static GitHub Pages demo
+
+The `docs/` folder contains a separate static voting demo. Votes are kept only
+in the current browser tab, reset on refresh, and are not shared with others.
+This demo does not use AWS, Terraform, Kubernetes, or a backend.
+
+To publish it, push the `docs/` folder to GitHub. Under **Settings > Pages**,
+select **Deploy from a branch**, choose `main` and `/docs`, and save. GitHub
+will provide the site URL after deployment.
+
+The Terraform workflow is unrelated to GitHub Pages. Disable it in the
+repository's **Actions** tab if you no longer want it to run.
+
 #### Instructions on how to install voting application:
 
 Source is used from given voting application in Home Assigment [example-voting-app](https://github.com/dockersamples/example-voting-app). Added Terraform files and edited deployment files for HPA to be enabled.
