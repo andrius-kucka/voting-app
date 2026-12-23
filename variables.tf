@@ -1,11 +1,11 @@
 variable "aws_region" {
-  type = string
-  default = "eu-central-1"
+  type        = string
+  default     = "eu-central-1"
   description = "The AWS region to be used for tan be changed to any other. Default is used eu-north-1"
 }
 
 variable "default_vpc_subnets" {
-  type = list(string)
+  type        = list(string)
   description = "Two subnets that needs to be provided from AWS account"
 
   validation {

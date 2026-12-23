@@ -3,8 +3,8 @@ resource "aws_eks_cluster" "aws_eks" {
   role_arn = aws_iam_role.eks_cluster.arn
 
   vpc_config {
-    subnet_ids = var.default_vpc_subnets
-    security_group_ids      = [aws_security_group.vote.id]
+    subnet_ids         = var.default_vpc_subnets
+    security_group_ids = [aws_security_group.vote.id]
   }
 
   tags = {
@@ -44,10 +44,10 @@ resource "aws_security_group" "vote" {
   }
 
   ingress {
-      from_port = 0
-      to_port   = 0
-      protocol  = -1
-      self      = true
+    from_port = 0
+    to_port   = 0
+    protocol  = -1
+    self      = true
   }
 
   tags = {
