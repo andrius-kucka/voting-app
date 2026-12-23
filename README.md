@@ -2,9 +2,8 @@
 
 ## Static GitHub Pages demo
 
-The `docs/` folder contains a separate static voting demo. Votes are kept only
-in the current browser tab, reset on refresh, and are not shared with others.
-This demo does not use AWS, Terraform, Kubernetes, or a backend.
+The `docs/` folder contains a separate static question-and-answer demo.
+It does not record votes or use AWS, Terraform, Kubernetes, or a backend.
 
 To publish it, push the `docs/` folder to GitHub. Under **Settings > Pages**,
 select **Deploy from a branch**, choose `main` and `/docs`, and save. GitHub
